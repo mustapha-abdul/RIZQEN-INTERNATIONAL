@@ -750,11 +750,8 @@
       <h3 class="font-serif text-3xl sm:text-4xl font-semibold text-ink mt-2">RIZQEN CORE</h3>
       <p class="text-sm font-semibold text-bronze mt-1">A Smarter Way to Manage Business Operations.</p>
       <span
-        class="inline-flex mt-4 px-3 py-1 rounded-full bg-charcoal text-white text-[10px] font-semibold tracking-wider uppercase">Currently
-        Under Development</span>
-      <p class="text-sm leading-relaxed text-mutedInk mt-4">RIZQEN CORE is an upcoming business management platform
-        being developed under RIZQEN INTERNATIONAL. It is designed to bring important business operations together in
-        one organised system.</p>
+        class="inline-flex mt-4 px-3 py-1 rounded-full bg-charcoal text-white text-[10px] font-semibold tracking-wider uppercase"><escape>LIVE NOW</escape></span>
+      <p class="text-sm leading-relaxed text-mutedInk mt-4">RIZQEN CORE is now live. Explore the business management platform from RIZQEN INTERNATIONAL, built to help businesses organise inventory, sales, customers, invoices, and daily operations in one place.</p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mt-5 text-xs text-ink">
         <div class="rounded-xl bg-white p-3">Product &amp; inventory management</div>
         <div class="rounded-xl bg-white p-3">Sales and transaction tracking</div>
@@ -763,9 +760,11 @@
         <div class="rounded-xl bg-white p-3">Business performance monitoring</div>
         <div class="rounded-xl bg-white p-3">Staff and subscription management</div>
       </div>
-      <p class="text-[10px] font-bold tracking-[0.16em] text-bronze mt-6">RIZQEN CORE IS COMING. STAY TUNED.</p>
+      <p class="text-[10px] font-bold tracking-[0.16em] text-bronze mt-6">RIZQEN CORE IS LIVE. START MANAGING YOUR BUSINESS.</p>
+      <a href="https://rizqen-core.onrender.com/" target="_blank" rel="noopener noreferrer"
+        class="mt-5 w-full py-3 rounded-full bg-charcoal hover:bg-bronze text-white text-sm font-semibold transition-colors flex items-center justify-center gap-2">Visit RIZQEN CORE <span aria-hidden="true">↗</span></a>
       <button type="button" onclick="closeSubscribeModal()"
-        class="mt-5 w-full py-3 rounded-full bg-charcoal hover:bg-bronze text-white text-sm font-medium transition-colors">Close</button>
+        class="mt-2 w-full py-2.5 rounded-full border border-ink/15 text-mutedInk text-sm font-medium transition-colors">Close</button>
     </div>
   </div>
 
@@ -806,8 +805,8 @@
       {
         id: 1, code: '02 / 03', category: 'Projects', date: 'Currently Under Development',
         title: 'RIZQEN CORE Is in Development',
-        summary: 'An upcoming business management platform designed to organise important day-to-day operations.',
-        body: 'RIZQEN CORE is an upcoming business management platform being developed under RIZQEN INTERNATIONAL. It is designed to bring product and inventory management, sales tracking, customer records, invoices, receipts, business performance, staff management, and subscription management into one organised system. The product is currently under development and is not yet announced as launched.',
+        summary: 'A live business management platform for organising day-to-day operations.',
+        body: 'RIZQEN CORE is now live under RIZQEN INTERNATIONAL. It brings product and inventory management, sales tracking, customer records, invoices, receipts, business performance, staff management, and subscription management into one organised system. Visit the live platform to create your business account and get started.',
         img: 'imag1.avif'
       },
       {
@@ -1143,12 +1142,6 @@
     renderCarousel();
     renderFeed();
     updateNotificationBadges();
-    try {
-      if (!sessionStorage.getItem('rizqen-core-announcement-seen')) {
-        sessionStorage.setItem('rizqen-core-announcement-seen', '1');
-        setTimeout(() => openCoreModal(), 900);
-      }
-    } catch (e) { /* Storage may be unavailable; the announcement remains accessible from the bell. */ }
   </script>
 </body>
 
