@@ -1019,6 +1019,11 @@
     }
 
     // Navigation helpers
+    function setActiveSection(key) {
+      const button = document.querySelector('.top-nav-btn[data-nav="' + key + '"]');
+      if (button) button.click();
+    }
+
     function scrollToFeed() {
       document.getElementById('feed-section').scrollIntoView({ behavior: 'smooth' });
     }
